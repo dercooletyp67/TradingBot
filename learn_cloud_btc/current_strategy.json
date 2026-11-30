@@ -6,10 +6,10 @@
     "overbought": 80
   },
   "source": "auto_retune",
-  "mean_test_sharpe": 2.3823282991669967,
-  "overfit_gap": -1.4834645395864632,
+  "mean_test_sharpe": 2.3614039408450807,
+  "overfit_gap": -1.2262737039107279,
   "n_trials": 86,
-  "expected_max_null": 2.8155252778197677,
+  "expected_max_null": 2.853036609397318,
   "clears_null_bar": false,
-  "updated_at": "2026-11-30T01:17:55.967869"
+  "updated_at": "2026-11-30T10:35:41.191347"
 }
