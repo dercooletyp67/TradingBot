@@ -1,5 +1,16 @@
 [
   {
+    "id": 32,
+    "timestamp": "2026-12-06T13:23:30.712183",
+    "strategy": "rsi_reversion",
+    "instrument": "BTC-USD",
+    "side": "sell",
+    "units": 0.1554400695181205,
+    "price": 46241.84074921875,
+    "pnl": -353.87988188952335,
+    "oanda_order_id": "sim-1796563410712"
+  },
+  {
     "id": 31,
     "timestamp": "2026-12-03T13:19:31.423536",
     "strategy": "rsi_reversion",
