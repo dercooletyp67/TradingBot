@@ -4,7 +4,7 @@
   "instrument": "BTC-USD",
   "params_json": "{\"period\": 7, \"oversold\": 20, \"overbought\": 80}",
   "running": 1,
-  "last_heartbeat": "2026-12-06T21:29:25.275061",
+  "last_heartbeat": "2026-12-07T02:53:09.477888",
   "sim_balance": 10060.549182931916,
   "sim_position_units": -0.09761245414167546,
   "sim_entry_price": 46241.84074921875,
