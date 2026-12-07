@@ -5798,5 +5798,13 @@
     "instrument": "EUR_USD",
     "balance": 11355.217778182274,
     "unrealized_pnl": 0.0
+  },
+  {
+    "id": 726,
+    "timestamp": "2026-12-07T15:58:48.279324",
+    "strategy": "rsi_reversion",
+    "instrument": "EUR_USD",
+    "balance": 11355.217778182274,
+    "unrealized_pnl": -4.278325902680666
   }
 ]
