@@ -1,5 +1,16 @@
 [
   {
+    "id": 147,
+    "timestamp": "2026-12-18T13:11:54.724727",
+    "strategy": "rsi_reversion",
+    "instrument": "EUR_USD",
+    "side": "buy",
+    "units": 5284.974898825168,
+    "price": 1.071457122520038,
+    "pnl": 0.0,
+    "oanda_order_id": "sim-1797599514724"
+  },
+  {
     "id": 146,
     "timestamp": "2026-12-17T17:18:38.780695",
     "strategy": "rsi_reversion",
