@@ -1,5 +1,19 @@
 [
   {
+    "id": 337,
+    "timestamp": "2026-12-22T01:58:42.881868",
+    "old_strategy": "rsi_reversion",
+    "old_params_json": "{\"period\": 21, \"oversold\": 20, \"overbought\": 80}",
+    "new_strategy": "rsi_reversion",
+    "new_params_json": "{\"period\": 21, \"oversold\": 20, \"overbought\": 80}",
+    "mean_test_sharpe": 5.089381936977538,
+    "overfit_gap": -3.0255972088056478,
+    "changed": 0,
+    "n_trials": 86,
+    "expected_max_null": 4.762789877969454,
+    "clears_null_bar": 1
+  },
+  {
     "id": 336,
     "timestamp": "2026-12-21T19:41:16.532105",
     "old_strategy": "rsi_reversion",
@@ -2774,20 +2788,6 @@
   {
     "id": 138,
     "timestamp": "2026-10-04T12:45:10.010906",
-    "old_strategy": "rsi_reversion",
-    "old_params_json": "{\"period\": 21, \"oversold\": 20, \"overbought\": 80}",
-    "new_strategy": "rsi_reversion",
-    "new_params_json": "{\"period\": 21, \"oversold\": 20, \"overbought\": 80}",
-    "mean_test_sharpe": 3.906251034210016,
-    "overfit_gap": -3.941900055917098,
-    "changed": 0,
-    "n_trials": 86,
-    "expected_max_null": 4.2393741633737445,
-    "clears_null_bar": 0
-  },
-  {
-    "id": 137,
-    "timestamp": "2026-10-04T06:15:51.740320",
     "old_strategy": "rsi_reversion",
     "old_params_json": "{\"period\": 21, \"oversold\": 20, \"overbought\": 80}",
     "new_strategy": "rsi_reversion",
