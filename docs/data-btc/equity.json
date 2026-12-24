@@ -4094,5 +4094,13 @@
     "instrument": "BTC-USD",
     "balance": 10548.220484847732,
     "unrealized_pnl": -27.794710308111313
+  },
+  {
+    "id": 513,
+    "timestamp": "2026-12-24T01:54:31.051587",
+    "strategy": "rsi_reversion",
+    "instrument": "BTC-USD",
+    "balance": 10548.220484847732,
+    "unrealized_pnl": -43.16861787306676
   }
 ]
