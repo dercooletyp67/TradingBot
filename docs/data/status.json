@@ -4,7 +4,7 @@
   "instrument": "EUR_USD",
   "params_json": "{\"period\": 21, \"oversold\": 20, \"overbought\": 80}",
   "running": 1,
-  "last_heartbeat": "2026-12-25T16:17:29.058507",
+  "last_heartbeat": "2026-12-25T21:27:17.336218",
   "sim_balance": 11277.255900005768,
   "sim_position_units": 5261.967860376536,
   "sim_entry_price": 1.0721029845169612,
