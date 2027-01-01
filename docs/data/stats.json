@@ -1,8 +1,8 @@
 {
-  "current_balance": 11223.672815232436,
+  "current_balance": 11219.622191218303,
   "starting_balance": 10000.0,
-  "total_return_pct": 12.23672815232435,
+  "total_return_pct": 12.196221912183036,
   "max_drawdown_pct": -5.967681859187646,
-  "num_trades": 162,
-  "win_rate_pct": 9.876543209876543
+  "num_trades": 163,
+  "win_rate_pct": 9.815950920245399
 }
